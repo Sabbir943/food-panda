@@ -1,0 +1,151 @@
+/* laptop device  */
+@media screen and (max-width:1200px){
+   #tv-content h1{
+    font-size: 40px;
+   } 
+   input{
+    height: 53px;
+    width: 400px;
+    border-radius: 6px;
+   }
+   .bt{
+    height: 53px;
+   }
+}
+/* tablet device */
+@media screen and (max-width:1024px){
+  #tv-content h1{
+    font-size: 20px;
+    
+   }   
+   #tv-content p{
+    font-size: 12px;
+   }
+   #tv-img img{
+    width: 200px;
+    height: 200px;
+   }
+   #tv-show{
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+   }
+   #abba{
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+   }
+   #cat h1{
+    text-align: center;
+   }
+   input{
+    height: 33px;
+    width: 250px;
+    border-radius: 6px;
+   }
+   .bt{
+    height: 33px;
+   }
+   #shoes{
+    flex-direction: column;
+    
+   }
+   #d{
+    padding: 80px 80px;
+    
+   }
+   input{
+    width: 400px;
+   }
+   .bt{
+    height: 28px;
+   }
+    
+}
+/* Android landscape */
+@media screen and (max-width:769px){
+  #d{
+    padding: 60px 60px;
+
+  }  
+  #father{
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+/* Android portait */
+@media screen and (max-width:569px){
+  #nav-img img{
+    width: 80px;
+    height: 80px;
+}  
+#tv-content h1{
+    font-size: 18px;
+}
+#tv-content p{
+    font-size: 12px;
+}
+#tv-content button{
+    width: 100px;
+}
+#cat h1{
+    font-size: 24px;
+}
+.catagories{
+    justify-content: space-between;
+}
+
+.h{
+    font-size: 15px;
+}
+#nav-bar{
+    gap: 120px;
+    
+}
+#tv-content button{
+    width: 80px;
+    font-size: 10px;
+}
+.catagories{
+    margin-right: 30px;
+    margin-left: 30px;
+}
+.s img{
+    width: 150px;
+}
+#sh h2{
+    font-size: 18px;
+}
+#sh p{
+   font-size: 12px;
+}
+#sh button{
+    font-size: 10px;
+}
+#d{
+   padding: 50px 50px; 
+}
+#d h1{
+    font-size: 15px;
+}
+#d p{
+    font-size: 10px;
+}
+#d input{
+    width: 200px;
+}
+#father{
+    flex-direction: column;
+    gap: 30px;
+}
+#father button{
+    
+    width: 60px;
+    height: 20px;
+}
+.bt{
+    text-align: center;
+    font-size: 10px;
+    padding: 16px;
+}
+}
